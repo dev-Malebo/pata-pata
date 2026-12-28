@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Outfit", "Avenir Next", system-ui, sans-serif;
+
+  --color-paper: #f4efe6;
+  --color-paper-2: #ebe3d4;
+  --color-ink: #241c16;
+  --color-muted: #5e5146;
+  --color-clay: #8a3424;
+  --color-clay-deep: #6e291c;
+  --color-brass: #8d7040;
+  --color-line: #dccfba;
+
+  --radius-sm: 0.125rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.75rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    line-height: 1.08;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: #8a3424;
+    color: #f4efe6;
+  }
+}
+
+@layer components {
+  .tap {
+    transition: scale 150ms ease-out, background-color 180ms ease-out, color 180ms ease-out;
+  }
+
+  .tap:active:not(:disabled) {
+    scale: 0.96;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tap {
+      transition: none;
+    }
+
+    .tap:active:not(:disabled) {
+      scale: 1;
+    }
+  }
+}

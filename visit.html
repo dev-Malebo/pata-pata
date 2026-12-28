@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit · Pata Pata</title>
+  <meta name="description" content="286 Fox Street, Jeppestown. Call 079 089 3676 or WhatsApp Pata Pata to reserve. Open daily 08:00–23:30.">
+  <meta name="theme-color" content="#8a3424">
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="index.html"><strong>Pata Pata</strong><span>Fox Street · Maboneng</span></a>
+      <nav class="desk" aria-label="Primary">
+        <a class="nav" href="menu.html">Menu</a>
+        <a class="nav" href="about.html">The room</a>
+        <a class="nav" href="visit.html" aria-current="page">Visit</a>
+        <a class="btn" href="visit.html#book">Reserve</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="skip">Open menu</span>Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile" aria-label="Mobile">
+      <a href="menu.html">Menu</a>
+      <a href="about.html">The room</a>
+      <a href="visit.html">Visit</a>
+      <a class="btn" href="#book">Reserve a table</a>
+    </nav>
+  </header>
+  <main id="content">
+    <header class="wrap intro">
+      <p class="kicker">Fox Street</p>
+      <h1>Come in, or send a message first.</h1>
+      <p class="lede">A table is confirmed by a person, not by this page. The form opens WhatsApp with your details filled in.</p>
+    </header>
+    <div class="wrap visit page">
+      <section>
+        <h2>Find the door</h2>
+        <p class="label">Address</p>
+        <p>286 Fox Street, Jeppestown, Johannesburg, 2094<br>Maboneng Precinct</p>
+        <p class="label">Phone and WhatsApp</p>
+        <p><a class="phone" href="tel:+27790893676">079 089 3676</a></p>
+        <p class="label">Hours</p>
+        <ul class="hours">
+          <li><span>Monday</span><span>08:00 – 23:30</span></li>
+          <li><span>Tuesday</span><span>08:00 – 23:30</span></li>
+          <li><span>Wednesday</span><span>08:00 – 23:30</span></li>
+          <li><span>Thursday</span><span>08:00 – 23:30</span></li>
+          <li><span>Friday</span><span>08:00 – 23:30</span></li>
+          <li><span>Saturday</span><span>08:00 – 23:30</span></li>
+          <li><span>Sunday</span><span>08:00 – 23:30</span></li>
+        </ul>
+        <p class="note">Hours follow the public listing. A live set can push the night later.</p>
+        <div class="actions">
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Pata+Pata+286+Fox+Street+Jeppestown+Johannesburg" target="_blank" rel="noreferrer">Directions</a>
+          <a class="btn ghost" href="https://www.ubereats.com/za/store/pata-pata-african-restaurant-maboneng/OxLvy5fWTOSuXuuKmTUX_Q" target="_blank" rel="noreferrer">Order delivery</a>
+        </div>
+        <iframe class="map" title="Map showing 286 Fox Street, Jeppestown" src="https://maps.google.com/maps?q=286%20Fox%20Street%2C%20Jeppestown%2C%20Johannesburg&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+      <section class="book" id="book">
+        <h2>Reserve</h2>
+        <p class="note">This does not hold the table. It opens a WhatsApp chat to 079 089 3676 with your request.</p>
+        <form id="book-form" novalidate>
+          <label>Name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <div class="pair">
+            <label>People
+              <select name="party">
+                <option>1</option><option selected>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option><option>8</option>
+                <option>9</option><option>10</option><option>11</option><option>12</option>
+              </select>
+            </label>
+            <label>Time
+              <select name="time">
+                <option>08:00</option><option>08:30</option><option>09:00</option><option>09:30</option>
+                <option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                <option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option>
+                <option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option>
+                <option>18:00</option><option>18:30</option><option selected>19:00</option><option>19:30</option>
+                <option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option>
+                <option>22:00</option><option>22:30</option><option>23:00</option>
+              </select>
+            </label>
+          </div>
+          <label>Date
+            <input name="date" type="date" required>
+          </label>
+          <label>Note
+            <textarea name="note" rows="3" placeholder="Outside table, a birthday, a high chair"></textarea>
+          </label>
+          <p class="error" role="alert"></p>
+          <button class="btn" type="submit">Send on WhatsApp</button>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <h2>Pata Pata</h2>
+        <p>African cooking, cocktails and live music at 286 Fox Street, in the Maboneng Precinct.</p>
+      </div>
+      <div>
+        <p>Open daily, 08:00 – 23:30</p>
+        <a class="phone" href="tel:+27790893676">079 089 3676</a>
+      </div>
+      <div>
+        <a href="index.html">Home</a><br>
+        <a href="menu.html">Menu</a><br>
+        <a href="about.html">The room</a>
+      </div>
+    </div>
+    <p class="wrap fine">Plates on this site are styled studies of the menu, not photographs of a single service. Printed prices can move — the board in the room is the one that counts.</p>
+  </footer>
+  <a class="wa" href="https://wa.me/27790893676?text=Hello%20Pata%20Pata%20%E2%80%94%20I%20would%20like%20a%20table." target="_blank" rel="noreferrer">WhatsApp</a>
+  <script src="site.js"></script>
+</body>
+</html>

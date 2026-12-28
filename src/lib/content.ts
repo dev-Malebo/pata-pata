@@ -21,7 +21,7 @@ export const restaurant = {
     { day: "Tuesday", time: "08:00 – 23:30" },
     { day: "Wednesday", time: "08:00 – 23:30" },
     { day: "Thursday", time: "08:00 – 23:30" },
-    { day: "Friday", time: "08:00 – 23:30" },
+    { day: "Friday", time: "08:00 – 23:30", note: "Hours might differ" },
     { day: "Saturday", time: "08:00 – 23:30" },
     { day: "Sunday", time: "08:00 – 23:30" },
   ],

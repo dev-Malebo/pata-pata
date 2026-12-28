@@ -113,7 +113,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           <div className="text-sm">
             <p className="font-medium text-ink">Visit</p>
             <p className="mt-2 text-muted">{restaurant.address}</p>
-            <p className="mt-1 text-muted">Open daily, 08:00 – 23:30</p>
+            <p className="mt-1 text-muted">Open daily, 08:00 – 23:30. Friday can differ.</p>
             <a className="mt-3 inline-flex min-h-11 items-center text-clay" href={`tel:${restaurant.phoneTel}`}>
               {restaurant.phoneDisplay}
             </a>

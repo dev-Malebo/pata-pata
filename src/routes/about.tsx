@@ -43,9 +43,9 @@ function AboutPage() {
               Afro-soul, DJ sets. Weekends fill up. A message ahead is the polite way to arrive.
             </p>
             <p>
-              On Google the house sits at 4.1 from 2,147 reviews, with most tables landing between R200 and
-              R400 a person. Dine-in, takeaway and delivery are all part of the offer. It is a restaurant you
-              can plan, and also one you can fall into on the way somewhere else.
+              African cooking and cocktails, in a rustic-chic room with pavement tables and live music through
+              the week. Casual and cosy, with a historic Fox Street shell that still feels current. Groups,
+              tourists and students share the floor. Breakfast runs into lunch, dinner and a late plate.
             </p>
           </div>
           <aside className="h-fit border border-line bg-paper-2 p-6">
@@ -78,19 +78,23 @@ function AboutPage() {
           </figcaption>
         </figure>
 
-        <section className="mt-16 grid gap-6 md:grid-cols-3">
+        <section className="mt-16 grid gap-6 md:grid-cols-2">
           {[
             {
               title: "Eat",
-              copy: "South African and broader African plates, from tripe to a hanging kebab of prawn and calamari.",
+              copy: "Breakfast, brunch, lunch and dinner, plus small plates, a quick bite, dessert and late-night food. Vegan and vegetarian plates, an all-you-can-eat sitting, catering and a private dining room.",
             },
             {
               title: "Drink",
-              copy: "Cocktails, local beer and a South African wine list. Coffee and rooibos if the night is still early.",
+              copy: "A bar on site: cocktails, beer, wine, spirits, coffee and tea, with happy-hour drinks and food. Sport on the screen when it is on.",
             },
             {
-              title: "Listen",
-              copy: "Live jazz and Afro-soul, plus DJ nights. The room is built for staying, not for a quick turn.",
+              title: "The room",
+              copy: "Dine in, sit outside, take away or get it delivered. Wheelchair-accessible parking, entrance, seating and toilet. Live music through the week.",
+            },
+            {
+              title: "Before you come",
+              copy: "Reservations are taken, and they are worth making for brunch and dinner. Cards, debit and tap to pay. High chairs. Free street parking, though a bay can take a minute.",
             },
           ].map((item) => (
             <div key={item.title} className="border-t border-clay pt-4">

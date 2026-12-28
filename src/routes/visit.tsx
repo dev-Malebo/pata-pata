@@ -10,7 +10,7 @@ export const Route = createFileRoute("/visit")({
       {
         name: "description",
         content:
-          "286 Fox Street, Jeppestown. Call 079 089 3676 or WhatsApp Pata Pata to reserve. Open daily 08:00–23:30.",
+          "286 Fox Street, Jeppestown. Call 079 089 3676 or WhatsApp Pata Pata to reserve. Open daily 08:00–23:30. Friday hours might differ.",
       },
     ],
   }),
@@ -56,12 +56,17 @@ function VisitPage() {
                   {restaurant.hours.map((row) => (
                     <li key={row.day} className="flex justify-between gap-4 py-2">
                       <span>{row.day}</span>
-                      <span className="tabular-nums text-muted">{row.time}</span>
+                      <span className="text-right text-muted">
+                        <span className="tabular-nums">{row.time}</span>
+                        {"note" in row && row.note ? (
+                          <span className="mt-0.5 block text-xs">{row.note}</span>
+                        ) : null}
+                      </span>
                     </li>
                   ))}
                 </ul>
                 <p className="mt-3 text-muted">
-                  Hours follow the public listing. A live set can push the night later.
+                  Hours follow the Google listing. Friday can shift. A live set can push the night later.
                 </p>
               </dd>
             </div>

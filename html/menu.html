@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu · Pata Pata</title>
+  <meta name="description" content="Starters, pot food, the hanging seafood kebab, burgers, sides and dessert at Pata Pata on Fox Street.">
+  <meta name="theme-color" content="#8a3424">
+  <link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="index.html"><strong>Pata Pata</strong><span>Fox Street · Maboneng</span></a>
+      <nav class="desk" aria-label="Primary">
+        <a class="nav" href="menu.html" aria-current="page">Menu</a>
+        <a class="nav" href="about.html">The room</a>
+        <a class="nav" href="visit.html">Visit</a>
+        <a class="btn" href="visit.html#book">Reserve</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="skip">Open menu</span>Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile" aria-label="Mobile">
+      <a href="menu.html">Menu</a>
+      <a href="about.html">The room</a>
+      <a href="visit.html">Visit</a>
+      <a class="btn" href="visit.html#book">Reserve a table</a>
+    </nav>
+  </header>
+  <main id="content">
+    <header class="wrap intro">
+      <p class="kicker">The board</p>
+      <h1>Eat first. Argue about the music after.</h1>
+      <p class="lede">Prices are from the printed menus in the room. They move. If you are booking a table of more than six, ask us to confirm the board.</p>
+    </header>
+    <div class="tools">
+      <div class="wrap tools-inner">
+        <label class="skip" for="menu-search">Search the menu</label>
+        <input id="menu-search" type="search" placeholder="Search dishes">
+        <div class="chips" role="tablist" aria-label="Menu sections">
+          <button type="button" role="tab" aria-selected="true" data-section="all">All</button>
+          <button type="button" role="tab" aria-selected="false" data-section="starters">To start</button>
+          <button type="button" role="tab" aria-selected="false" data-section="pot">From the pot</button>
+          <button type="button" role="tab" aria-selected="false" data-section="grill">Grill</button>
+          <button type="button" role="tab" aria-selected="false" data-section="light">Light meals</button>
+          <button type="button" role="tab" aria-selected="false" data-section="sides">Sides</button>
+          <button type="button" role="tab" aria-selected="false" data-section="dessert">Dessert</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap" style="padding-bottom: 4rem;">
+      <section class="group" data-section="starters">
+        <h2>To start</h2>
+        <p>Small plates from the pass, before the pot or the grill.</p>
+        <ul class="dishes">
+          <li><div><p class="dish-name">Chicken livers</p><p class="detail">Pan-fried in a spicy tomato and onion relish, with homemade bread.</p></div><p class="price">R65</p></li>
+          <li><div><p class="dish-name">Pata Pata wings</p><p class="detail">Sticky, spicy wings.</p></div><p class="price">R75</p></li>
+          <li><div><p class="dish-name">Rooibos-smoked ostrich carpaccio <span class="tag">Asked for</span></p><p class="detail">Thin-sliced ostrich, rooibos smoke and a citrus dressing.</p></div><p class="price">R95</p></li>
+          <li><div><p class="dish-name">Prawn salad <span class="tag">Asked for</span></p><p class="detail">Prawns, leaves and avocado with a citrus dressing.</p></div><p class="price">R125</p></li>
+        </ul>
+      </section>
+      <section class="group" data-section="pot">
+        <h2>From the pot</h2>
+        <p>Long braises. The plates guests ask for by name.</p>
+        <ul class="dishes">
+          <li><div><p class="dish-name">Mogodu <span class="tag">Asked for</span></p><p class="detail">Slow-cooked tripe, with pap or a dumpling.</p></div><p class="price">R85</p></li>
+          <li><div><p class="dish-name">Tripe and trotters <span class="tag">Asked for</span></p><p class="detail">A long braise, finished with the starch you choose.</p></div><p class="price">R95</p></li>
+          <li><div><p class="dish-name">Umleqwa chicken <span class="tag">Asked for</span></p><p class="detail">Chicken cooked in the traditional pot style.</p></div><p class="price">R145</p></li>
+          <li><div><p class="dish-name">GoGo’s oxtail <span class="tag">Asked for</span></p><p class="detail">Slow-braised oxtail in a rich gravy.</p></div><p class="price">R165</p></li>
+          <li><div><p class="dish-name">Beef short rib</p><p class="detail">Braised until it gives, with pap or rice and chakalaka.</p></div><p class="price">R185</p></li>
+          <li><div><p class="dish-name">Lamb shank</p><p class="detail">In the house tomato sauce, with a starch of your choice.</p></div><p class="price">R195</p></li>
+        </ul>
+      </section>
+      <section class="group" data-section="grill">
+        <h2>Grill</h2>
+        <p>Fire, lemon, and the hanging kebab the room is known for.</p>
+        <ul class="dishes">
+          <li><div><p class="dish-name">Seafood hanging kebab <span class="tag">Asked for</span></p><p class="detail">Prawns, calamari and line fish, grilled and served hanging.</p></div><p class="price">R220</p></li>
+        </ul>
+      </section>
+      <section class="group" data-section="light">
+        <h2>Light meals</h2>
+        <p>Burgers and plates that still come with the house sauce.</p>
+        <ul class="dishes">
+          <li><div><p class="dish-name">The Pata Pata burger <span class="tag">Asked for</span></p><p class="detail">200g beef patty, cheddar, tomato, onion, lettuce, pickles and house sauce, with chips.</p></div><p class="price">R95</p></li>
+          <li><div><p class="dish-name">Grilled chicken burger</p><p class="detail">Charred chicken, salad and chips.</p></div><p class="price">R85</p></li>
+          <li><div><p class="dish-name">Chicken wings and chips</p><p class="detail">A smaller plate of the sticky wings.</p></div><p class="price">R75</p></li>
+          <li><div><p class="dish-name">Fish and chips</p><p class="detail">Fried fish, chips and a lemon.</p></div><p class="price">R85</p></li>
+          <li><div><p class="dish-name">Beef trinchado and chips</p><p class="detail">Beef strips in a peppery sauce, with chips.</p></div><p class="price">R95</p></li>
+          <li><div><p class="dish-name">Pata Pata platter</p><p class="detail">A shared plate. Ask what the kitchen has put on it today.</p></div><p class="price">R180</p></li>
+        </ul>
+      </section>
+      <section class="group" data-section="sides">
+        <h2>Sides</h2>
+        <p>Pap is the one. The rest keep it company.</p>
+        <ul class="dishes">
+          <li><div><p class="dish-name">Pap</p><p class="detail">Smooth maize porridge.</p></div><p class="price">R25</p></li>
+          <li><div><p class="dish-name">Rice</p><p class="detail">Steamed.</p></div><p class="price">R25</p></li>
+          <li><div><p class="dish-name">Dumpling</p><p class="detail">Steamed, for gravy.</p></div><p class="price">R30</p></li>
+          <li><div><p class="dish-name">Chips</p><p class="detail">Hot and salted.</p></div><p class="price">R30</p></li>
+          <li><div><p class="dish-name">Chakalaka</p><p class="detail">Spiced tomato and bean relish.</p></div><p class="price">R30</p></li>
+          <li><div><p class="dish-name">Creamed spinach</p><p class="detail">The green plate people reorder.</p></div><p class="price">R35</p></li>
+          <li><div><p class="dish-name">Coleslaw</p><p class="detail">Cabbage, carrot, a little cream.</p></div><p class="price">R25</p></li>
+        </ul>
+      </section>
+      <section class="group" data-section="dessert">
+        <h2>Dessert</h2>
+        <p>A short list. Sweet, and not precious.</p>
+        <ul class="dishes">
+          <li><div><p class="dish-name">Malva pudding</p><p class="detail">Warm sponge, apricot and custard.</p></div><p class="price">R55</p></li>
+          <li><div><p class="dish-name">Peppermint crisp tart</p><p class="detail">The classic fridge tart.</p></div><p class="price">R50</p></li>
+          <li><div><p class="dish-name">Ice cream, chocolate sauce</p><p class="detail">A plain bowl, done properly.</p></div><p class="price">R40</p></li>
+        </ul>
+      </section>
+      <section class="bar-note">
+        <div>
+          <h2>The bar</h2>
+          <p>Cocktails, with the Shaken Tacila the one guests name. Whisky, gin, vodka, rum and tequila by the pour. Local beer. South African wine by the glass and the bottle. Coffee runs from espresso to cappuccino, and the tea list includes rooibos.</p>
+          <p class="note">Drink prices live on the bar board, not here — they change with the bottle.</p>
+        </div>
+        <img class="photo mid" src="../public/photos/cocktail.jpg" alt="Amber cocktail with orange peel">
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <h2>Pata Pata</h2>
+        <p>African cooking, cocktails and live music at 286 Fox Street, in the Maboneng Precinct.</p>
+      </div>
+      <div>
+        <p>286 Fox Street, Jeppestown, Johannesburg, 2094</p>
+        <p>Open daily, 08:00 – 23:30</p>
+        <a class="phone" href="tel:+27790893676">079 089 3676</a>
+      </div>
+      <div>
+        <a href="index.html">Home</a><br>
+        <a href="about.html">The room</a><br>
+        <a href="visit.html">Visit</a>
+      </div>
+    </div>
+    <p class="wrap fine">Plates on this site are styled studies of the menu, not photographs of a single service. Printed prices can move — the board in the room is the one that counts.</p>
+  </footer>
+  <a class="wa" href="https://wa.me/27790893676?text=Hello%20Pata%20Pata%20%E2%80%94%20I%20would%20like%20a%20table." target="_blank" rel="noreferrer">WhatsApp</a>
+  <script src="site.js"></script>
+</body>
+</html>
